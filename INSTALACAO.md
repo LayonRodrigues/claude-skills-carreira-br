@@ -9,7 +9,7 @@ Escolha o caminho conforme onde você usa o Claude.
 ### Instalar para todos os projetos
 
 ```bash
-git clone https://github.com/SEU-USUARIO/claude-skills-carreira-br.git
+git clone https://github.com/LayonRodrigues/claude-skills-carreira-br.git
 mkdir -p ~/.claude/skills
 cp -R claude-skills-carreira-br/.claude/skills/* ~/.claude/skills/
 ```
@@ -17,7 +17,7 @@ cp -R claude-skills-carreira-br/.claude/skills/* ~/.claude/skills/
 No Windows com PowerShell:
 
 ```powershell
-git clone https://github.com/SEU-USUARIO/claude-skills-carreira-br.git
+git clone https://github.com/LayonRodrigues/claude-skills-carreira-br.git
 New-Item -ItemType Directory -Force "$HOME\.claude\skills"
 Copy-Item -Recurse -Force "claude-skills-carreira-br\.claude\skills\*" "$HOME\.claude\skills\"
 ```

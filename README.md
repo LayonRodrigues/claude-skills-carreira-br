@@ -48,7 +48,7 @@ Guia completo em [INSTALACAO.md](INSTALACAO.md). Resumo:
 ### Claude Code
 
 ```bash
-git clone https://github.com/SEU-USUARIO/claude-skills-carreira-br.git
+git clone https://github.com/LayonRodrigues/claude-skills-carreira-br.git
 mkdir -p ~/.claude/skills
 cp -R claude-skills-carreira-br/.claude/skills/* ~/.claude/skills/
 ```
